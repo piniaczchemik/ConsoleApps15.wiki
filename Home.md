@@ -1,6 +1,6 @@
-# Wiki Home Page: Student Name ID: 21900000
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: BSc Cyber Security
+# Wiki Home Page: Student Name ID: 21906354
+[Watch this video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
+## Course: BSc Artificial Intelligence
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO453 Lesson : Tue 10:30 Nick
 ## Course Work Assessment Part A
