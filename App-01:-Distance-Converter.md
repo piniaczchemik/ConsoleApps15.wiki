@@ -43,17 +43,17 @@ The Application should:
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | That equals: 10560 feet | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | That equals: 1 miles | ok|
+| 04 | Feet to Miles | feet = 10560 | 2.0 | That equals: 2 miles | ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | That equals: 1609.34 meters| ok|
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | That equals: 3218.68 meters |wrong|
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | That equals: 0.9999999787616741 miles | wrong | 
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | That equals: 2.000006177318808 miles  | wrong|
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | That equals: 3.281 feet | |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | That equals: 6.562 feet | |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | That equals: 1.0000000076293947 meters | |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | That equals: 2.0000000152587893 meters | |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -67,4 +67,4 @@ The Application should:
 2. Extension by adding more units
 3. Limitation when you type text it throws an exception
 4. Improvement in adding another language
-5. Improvement, Extension or limitation
+5. Improvement correct the result 
