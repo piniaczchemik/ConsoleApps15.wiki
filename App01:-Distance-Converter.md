@@ -63,8 +63,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
+1. Improvement: make interface
+2. Extension by adding more units
+3. Limitation when you type text it throws an exception
+4. Improvement in adding another language
 5. Improvement, Extension or limitation
